@@ -1,6 +1,6 @@
 {
   "##": "OonaCode Scoop manifest. version/url/hash are patched by packaging/scripts/bump-manifests.mjs at release time; the all-zero hash is a placeholder until the first release. Every URL here must RESOLVE (`scoop info` prints homepage + license, `scoop install` fetches url), so they all sit on the operator's own public origin — never on an unregistered domain and never on the private source repo, whose release URLs 404 for everyone and leak the repo path. The deployment serves/redirects /releases/download/* to the artefact store; OONACODE_DOWNLOAD_BASE points a bump at another public artefact host. check-manifests.mjs enforces all of this. Publish this file into the public Scoop bucket — `scoop bucket add oonacode <bucket-url>; scoop install oonacode`.",
-  "version": "0.3.458",
+  "version": "0.3.459",
   "description": "OonaCode — Windows-first multi-provider coding agent: the oona CLI, headless host service and local web UI (Claude Code engine, any model provider, personal remote access).",
   "homepage": "https://oonacode.oonak.ai",
   "license": {
@@ -8,8 +8,8 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://oonacode.oonak.ai/releases/download/v0.3.458/oonacode-win32-x64.zip",
-      "hash": "fc1ad386b9e98204448b031eccd49ea600e20d74b70b0961a30ed5d7e97fff08"
+      "url": "https://oonacode.oonak.ai/releases/download/v0.3.459/oonacode-win32-x64.zip",
+      "hash": "ab4b2316b939934b844a81eeabedae786ed43191fc03a17743dd13e28e771f5b"
     }
   },
   "bin": ["oona.exe", ["oona.exe", "oonacode"]],
